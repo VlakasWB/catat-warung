@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/VlakasWB/backend-catat-warung
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/VlakasWB/frontend-catat-warung
